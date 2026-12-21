@@ -76,7 +76,7 @@
               Martinique Departmental Fishing Federation and
               LIBio, UR4367, University of Nancy)
             - Main contributor
-            - Funded by the ANR up to 540 000 €
+            - Funded by the ANR up to €540,000
     - year: 2027-2029
     - title: >-
         Draft Status Report on the Conservation of the Fish
@@ -94,7 +94,7 @@
             Using Metabarcoding in Martinique
           contents:
             - Main contributor
-            - Funded by the OFB/ODE/DEAL up to 100 000 €
+            - Funded by the OFB/ODE/DEAL up to €100,000
     - title: Projet FONDECYT Regular 2026
       logo: /assets/img/fondecyt_logo.png
       logo_alt: FONDECYT
@@ -106,7 +106,7 @@
           contents:
             - Main contributor - Nicolas Gouin (University of La Serena, Chile)
             - Participation à 20%% contribution
-            - Funded by FONDECYT up to 200 000 €
+            - Funded by FONDECYT up to €200,000
     - year: 2023-2026
     - title: Projet InCrust
       logos:
@@ -119,7 +119,7 @@
             Martinique
           contents:
             - Main contributor
-            - Funded by the OFB/ODE/DEAL up to 302 000 €
+            - Funded by the OFB/ODE/DEAL up to €302,000
     - year: 2024-2026
     - title: Projet Toxeau
       logo: assets/img/logo-UPsquared.png
@@ -132,7 +132,7 @@
             - 15% Contribution
             - >-
               Funded by the UP-SQUARED (PIA4 / France 2030 ExcellenceS) Program
-              up to 15 000 €
+              up to €15,000
     - year: 2023-2025
     - title: Projet eCray’on
       logo: assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
@@ -143,7 +143,21 @@
             plague (Aphanomyces astaci) in watercourses
           contents:
             - 30% Contribution
-            - Funded by the OFB/non-academic partners up to 280 000 €
+            - Funded by the OFB/non-academic partners up to €280,000
+    - year: 2022-2024
+    - title: Ph.D. Scholarship
+      logos:
+        - src: /assets/img/logo_GPCU_negatif.jpg
+        - src: /assets/img/logo_region_NA.png
+      description:
+        - title: >-
+            Invasive Exotic Crayfish - Carriers of the Pathogen
+            Aphanomyces astaci and Their Impact on Native Crayfish
+          contents:
+            - Thesis Advisor
+            - >-
+            Funded by the Grand Poitiers Urban Community and
+            by the Nouvelle-Aquitaine Region up to €108,000
     - year: 2021-2024
     - title: Projet RECODE
       logo: assets/img/Logo-ANR-bleu-RVB.png
@@ -153,7 +167,7 @@
             genetically-based approach
           contents:
             - 10% Contribution
-            - Funded by the ANR up to 268 000 €
+            - Funded by the ANR up to €268,000
     - year: 2020-2023
     - title: Projet Symchrosex
       logo: assets/img/Logo-ANR-bleu-RVB.png
@@ -163,7 +177,7 @@
             endosymbiont genome
           contents:
             - 10% Contribution
-            - Funded by the ANR up to 295 000 €
+            - Funded by the ANR up to €295,000
 - title: Education
   type: time_table
   contents:
