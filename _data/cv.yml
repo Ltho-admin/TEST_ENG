@@ -56,7 +56,7 @@
 - title: Grants
   type: time_table
   contents:
-    - year: 2022-2026
+    - year: 2023-2026
     - title: Projet InCrust
       logos:
         - src: assets/img/DEAL-Martinique.png
@@ -68,7 +68,7 @@
             Martinique
           contents:
             - Main contributor
-            - Founded by the OFB/ODE/DEAL up to 273 000 €
+            - Founded by the OFB/ODE/DEAL up to 302 000 €
     - year: 2024-2026
     - title: Projet Toxeau
       logo: assets/img/logo-UPsquared.png
