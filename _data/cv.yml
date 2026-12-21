@@ -56,9 +56,6 @@
 - title: Grants (since 2023)
   type: time_table
   contents:
-- title: Contrats de financement
-  type: time_table
-  contents:
     - year: 2027-2031
     - title: >-
         Projet CREOLE-CLD (ANR « Chlordécone II : Sociétés et multi-expositions »)
@@ -95,7 +92,8 @@
           contents:
             - Main contributor
             - Funded by the OFB/ODE/DEAL up to €100,000
-    - title: Projet FONDECYT Regular 2026
+    - year: 2026-2029
+    - title: FONDECYT Regular 2026 Project
       logo: /assets/img/fondecyt_logo.png
       logo_alt: FONDECYT
       description:
@@ -107,8 +105,32 @@
             - Main contributor - Nicolas Gouin (University of La Serena, Chile)
             - Participation à 20%% contribution
             - Funded by FONDECYT up to €200,000
+    - year: 2025-2027
+    - title: EcrITur Project
+      logo: assets/img/logo-UPsquared.png
+      description:
+        - title: >-
+            Ecology and Behavior of Invasive crayfish
+            Under the Influence of TURbulence
+          contents:
+            - Main contributor
+            - >-
+              Funded by the UP-SQUARED (PIA4 / France 2030 ExcellenceS) Program
+              up to 12 000 €
+    - year: 2025-2027
+    - title: Locoflow Project
+      logo: assets/img/logo-UPsquared.png
+      description:
+        - title: >-
+            An interdisciplinary study of the relationships between 
+            the locomotion of fish and aquatic organisms and flow characteristics.
+          contents:
+            - Main contributor
+            - >-
+              Funded by the UP-SQUARED (PIA4 / France 2030 ExcellenceS) Program
+              up to 82 000 €
     - year: 2023-2026
-    - title: Projet InCrust
+    - title: InCrust Project
       logos:
         - src: /assets/img/DEAL-Martinique.png
         - src: /assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
@@ -121,7 +143,7 @@
             - Main contributor
             - Funded by the OFB/ODE/DEAL up to €302,000
     - year: 2024-2026
-    - title: Projet Toxeau
+    - title: Toxeau Project
       logo: assets/img/logo-UPsquared.png
       description:
         - title: >-
@@ -134,7 +156,7 @@
               Funded by the UP-SQUARED (PIA4 / France 2030 ExcellenceS) Program
               up to €15,000
     - year: 2023-2025
-    - title: Projet eCray’on
+    - title: eCray’on Project
       logo: assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
       description:
         - title: >-
@@ -159,7 +181,7 @@
               Funded by the Grand Poitiers Urban Community and
               by the Nouvelle-Aquitaine Region up to €108,000
     - year: 2021-2024
-    - title: Projet RECODE
+    - title: RECODE Project
       logo: assets/img/Logo-ANR-bleu-RVB.png
       description:
         - title: >-
@@ -169,7 +191,7 @@
             - 10% Contribution
             - Funded by the ANR up to €268,000
     - year: 2020-2023
-    - title: Projet Symchrosex
+    - title: Symchrosex Project
       logo: assets/img/Logo-ANR-bleu-RVB.png
       description:
         - title: >-
