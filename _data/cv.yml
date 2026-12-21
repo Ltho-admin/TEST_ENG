@@ -75,7 +75,8 @@
               AREBio - Research Association on Epidemiology and Biodiversity,
               Martinique Departmental Fishing Federation and
               LIBio, UR4367, University of Nancy)
-            - Founded by the ANR up to 540 000 €
+            - Main contributor
+            - Funded by the ANR up to 540 000 €
     - year: 2027-2029
     - title: >-
         Draft Status Report on the Conservation of the Fish
@@ -94,6 +95,18 @@
           contents:
             - Main contributor
             - Funded by the OFB/ODE/DEAL up to 100 000 €
+    - title: Projet FONDECYT Regular 2026
+      logo: /assets/img/fondecyt_logo.png
+      logo_alt: FONDECYT
+      description:
+        - title: >-
+            Seasonal dynamics of freshwater invertebrate responses to 
+            pesticide contamination and water condition -
+            a multi-omics analysis at organism and community levels
+          contents:
+            - Main contributor - Nicolas Gouin (University of La Serena, Chile)
+            - Participation à 20%% contribution
+            - Funded by FONDECYT up to 200 000 €
     - year: 2023-2026
     - title: Projet InCrust
       logos:
@@ -106,7 +119,7 @@
             Martinique
           contents:
             - Main contributor
-            - Founded by the OFB/ODE/DEAL up to 302 000 €
+            - Funded by the OFB/ODE/DEAL up to 302 000 €
     - year: 2024-2026
     - title: Projet Toxeau
       logo: assets/img/logo-UPsquared.png
@@ -118,7 +131,7 @@
           contents:
             - 15% Contribution
             - >-
-              Founded by the UP-SQUARED (PIA4 / France 2030 ExcellenceS) Program
+              Funded by the UP-SQUARED (PIA4 / France 2030 ExcellenceS) Program
               up to 15 000 €
     - year: 2023-2025
     - title: Projet eCray’on
@@ -130,7 +143,7 @@
             plague (Aphanomyces astaci) in watercourses
           contents:
             - 30% Contribution
-            - Founded by the OFB/non-academic partners up to 280 000 €
+            - Funded by the OFB/non-academic partners up to 280 000 €
     - year: 2021-2024
     - title: Projet RECODE
       logo: assets/img/Logo-ANR-bleu-RVB.png
@@ -140,7 +153,7 @@
             genetically-based approach
           contents:
             - 10% Contribution
-            - Founded by the ANR up to 268 000 €
+            - Funded by the ANR up to 268 000 €
     - year: 2020-2023
     - title: Projet Symchrosex
       logo: assets/img/Logo-ANR-bleu-RVB.png
@@ -150,7 +163,7 @@
             endosymbiont genome
           contents:
             - 10% Contribution
-            - Founded by the ANR up to 295 000 €
+            - Funded by the ANR up to 295 000 €
 - title: Education
   type: time_table
   contents:
