@@ -116,7 +116,7 @@
             - Main contributor
             - >-
               Funded by the UP-SQUARED (PIA4 / France 2030 ExcellenceS) Program
-              up to 12 000 €
+              up to €12,000
     - year: 2025-2027
     - title: Locoflow Project
       logo: assets/img/logo-UPsquared.png
@@ -128,20 +128,7 @@
             - Main contributor
             - >-
               Funded by the UP-SQUARED (PIA4 / France 2030 ExcellenceS) Program
-              up to 82 000 €
-    - year: 2023-2026
-    - title: InCrust Project
-      logos:
-        - src: /assets/img/DEAL-Martinique.png
-        - src: /assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
-        - src: /assets/img/ODE_Logotype_2019.png
-      description:
-        - title: >-
-            Inventory of freshwater fish and crustaceans using  metabarcoding in
-            Martinique
-          contents:
-            - Main contributor
-            - Funded by the OFB/ODE/DEAL up to €302,000
+              up to €82,000 
     - year: 2024-2026
     - title: Toxeau Project
       logo: assets/img/logo-UPsquared.png
@@ -155,6 +142,19 @@
             - >-
               Funded by the UP-SQUARED (PIA4 / France 2030 ExcellenceS) Program
               up to €15,000
+    - year: 2023-2026
+    - title: InCrust Project
+      logos:
+        - src: /assets/img/DEAL-Martinique.png
+        - src: /assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
+        - src: /assets/img/ODE_Logotype_2019.png
+      description:
+        - title: >-
+            Inventory of freshwater fish and crustaceans using  metabarcoding in
+            Martinique
+          contents:
+            - Main contributor
+            - Funded by the OFB/ODE/DEAL up to €302,000
     - year: 2023-2025
     - title: eCray’on Project
       logo: assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
