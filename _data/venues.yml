@@ -48,6 +48,10 @@
   url: https://www.journals.uchicago.edu/toc/fws/current
   color: "#0E5D8A"
 
+"Biology"
+  url: https://www.mdpi.com/journal/biology
+  color: "#2596BE"
+
 "J. Limnol.":
   url: https://www.jlimnol.it/jlimnol
   color: "#13549E"
