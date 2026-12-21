@@ -78,25 +78,28 @@
             - Founded by the ANR up to 540 000 €
     - year: 2027-2029
     - title: >-
-             Draft Status Report on the Conservation of the Fish 
-             Anablepsoides cryptocallus in Martinique
+        Draft Status Report on the Conservation of the Fish
+        Anablepsoides cryptocallus in Martinique
       logos:
-        - src: assets/img/DEAL-Martinique.png
-        - src: assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
-        - src: assets/img/ODE_Logotype_2019.png
+        - src: /assets/img/DEAL-Martinique.png
+          alt: DEAL Martinique
+        - src: /assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
+          alt: OFB
+        - src: /assets/img/ODE_Logotype_2019.png
+          alt: ODE
       description:
         - title: >-
-            Inventory of Anablepsoides cryptocallu
+            Inventory of Anablepsoides cryptocallus
             Using Metabarcoding in Martinique
           contents:
             - Main contributor
-            - Founded by the OFB/ODE/DEAL up to 100 000 €
+            - Funded by the OFB/ODE/DEAL up to 100 000 €
     - year: 2023-2026
     - title: Projet InCrust
       logos:
-        - src: assets/img/DEAL-Martinique.png
-        - src: assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
-        - src: assets/img/ODE_Logotype_2019.png
+        - src: /assets/img/DEAL-Martinique.png
+        - src: /assets/img/OFB_190702_PHILOGENIQUE_JG-02.jpg
+        - src: /assets/img/ODE_Logotype_2019.png
       description:
         - title: >-
             Inventory of freshwater fish and crustaceans using  metabarcoding in
